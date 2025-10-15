@@ -1,0 +1,6 @@
+crewai 
+langchain-google-genai 
+streamlit 
+python-dotenv 
+fastmcp 
+yfinance

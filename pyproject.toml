@@ -1,0 +1,14 @@
+[project]
+name = "financial-analyst-crew"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "crewai>=0.203.1",
+    "fastmcp>=2.12.4",
+    "langchain-google-genai>=2.1.12",
+    "python-dotenv>=1.1.1",
+    "streamlit>=1.50.0",
+    "yfinance>=0.2.66",
+]
